@@ -2,7 +2,7 @@
 
 A personal web development prototype for discovering and managing event listings in Morocco. It demonstrates event forms, database-backed CRUD, authentication integration and organizer ownership checks.
 
-This is portfolio and learning work. It is not a delivered client product, and it contains no Fanzone implementation or confidential material.
+This is portfolio and learning work. It is not a delivered client product.
 
 ## Current scope
 
